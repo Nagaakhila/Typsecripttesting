@@ -1,0 +1,15 @@
+"use strict";
+let message = "Hello Typescript";
+console.log(message);
+let age = 25;
+console.log(age);
+let Istrainer = true;
+console.log(Istrainer);
+let data = null;
+console.log(data);
+let value = undefined;
+console.log(value);
+let salary = 9000000000000000n;
+console.log(salary);
+let empid = Symbol('EMP001');
+console.log(empid);
